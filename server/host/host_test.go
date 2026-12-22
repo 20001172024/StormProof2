@@ -3,9 +3,9 @@ package host
 import (
 	"testing"
 
-	"github.com/20001172024/stormproof/kv"
-	"github.com/20001172024/stormproof/raft"
-	"github.com/20001172024/stormproof/sim"
+	"github.com/20001172024/stormproof2/kv"
+	"github.com/20001172024/stormproof2/raft"
+	"github.com/20001172024/stormproof2/sim"
 )
 
 func testConfig(disk *sim.Disk, id raft.NodeID, peers ...raft.NodeID) Config {

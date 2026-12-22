@@ -5,7 +5,7 @@ import (
 	"errors"
 	"hash/crc32"
 
-	"github.com/20001172024/stormproof/raft"
+	"github.com/20001172024/stormproof2/raft"
 )
 
 // Record layout, all integers little-endian:

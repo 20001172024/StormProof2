@@ -7,7 +7,7 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/20001172024/stormproof/storage"
+	"github.com/20001172024/stormproof2/storage"
 )
 
 func newTestDisk(cfg DiskConfig) *Disk { return NewDisk(cfg, NewRand(1, "disk-test")) }

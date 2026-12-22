@@ -1,8 +1,8 @@
 package transport
 
 import (
-	raftv1 "github.com/20001172024/stormproof/proto/stormproof/raft/v1"
-	"github.com/20001172024/stormproof/raft"
+	raftv1 "github.com/20001172024/stormproof2/proto/stormproof/raft/v1"
+	"github.com/20001172024/stormproof2/raft"
 )
 
 // ToProto converts a Raft message for the wire.

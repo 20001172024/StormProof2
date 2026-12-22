@@ -14,12 +14,12 @@ import (
 
 	"google.golang.org/grpc"
 
-	kvv1 "github.com/20001172024/stormproof/proto/stormproof/kv/v1"
-	raftv1 "github.com/20001172024/stormproof/proto/stormproof/raft/v1"
-	"github.com/20001172024/stormproof/raft"
-	"github.com/20001172024/stormproof/server/host"
-	"github.com/20001172024/stormproof/storage"
-	"github.com/20001172024/stormproof/transport"
+	kvv1 "github.com/20001172024/stormproof2/proto/stormproof/kv/v1"
+	raftv1 "github.com/20001172024/stormproof2/proto/stormproof/raft/v1"
+	"github.com/20001172024/stormproof2/raft"
+	"github.com/20001172024/stormproof2/server/host"
+	"github.com/20001172024/stormproof2/storage"
+	"github.com/20001172024/stormproof2/transport"
 )
 
 // Config configures a server.

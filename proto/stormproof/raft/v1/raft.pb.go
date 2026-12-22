@@ -455,7 +455,7 @@ const file_stormproof_raft_v1_raft_proto_rawDesc = "" +
 	"\bsnapshot\x18\x10 \x01(\v2\x1c.stormproof.raft.v1.SnapshotR\bsnapshot\x12\x18\n" +
 	"\acontext\x18\x11 \x01(\x04R\acontext2X\n" +
 	"\vRaftService\x12I\n" +
-	"\x04Send\x12\x1f.stormproof.raft.v1.SendRequest\x1a .stormproof.raft.v1.SendResponseBCZAgithub.com/20001172024/stormproof/proto/stormproof/raft/v1;raftv1b\x06proto3"
+	"\x04Send\x12\x1f.stormproof.raft.v1.SendRequest\x1a .stormproof.raft.v1.SendResponseBDZBgithub.com/20001172024/stormproof2/proto/stormproof/raft/v1;raftv1b\x06proto3"
 
 var (
 	file_stormproof_raft_v1_raft_proto_rawDescOnce sync.Once

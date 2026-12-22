@@ -23,7 +23,7 @@ import (
 	"fmt"
 	"io/fs"
 
-	"github.com/20001172024/stormproof/sim"
+	"github.com/20001172024/stormproof2/sim"
 )
 
 const (

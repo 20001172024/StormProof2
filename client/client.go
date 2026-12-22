@@ -15,7 +15,7 @@ import (
 	"google.golang.org/grpc/metadata"
 	"google.golang.org/grpc/status"
 
-	kvv1 "github.com/20001172024/stormproof/proto/stormproof/kv/v1"
+	kvv1 "github.com/20001172024/stormproof2/proto/stormproof/kv/v1"
 )
 
 // leaderAddrTrailer must match server.LeaderAddrTrailer. (It is repeated

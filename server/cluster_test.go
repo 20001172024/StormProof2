@@ -14,10 +14,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/20001172024/stormproof/check"
-	"github.com/20001172024/stormproof/client"
-	"github.com/20001172024/stormproof/kv"
-	"github.com/20001172024/stormproof/raft"
+	"github.com/20001172024/stormproof2/check"
+	"github.com/20001172024/stormproof2/client"
+	"github.com/20001172024/stormproof2/kv"
+	"github.com/20001172024/stormproof2/raft"
 )
 
 // testCluster runs real servers in this process: real gRPC on localhost,

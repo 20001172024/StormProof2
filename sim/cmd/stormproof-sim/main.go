@@ -37,9 +37,9 @@ import (
 	"sync"
 	"time"
 
-	"github.com/20001172024/stormproof/sim"
-	"github.com/20001172024/stormproof/sim/raftsim"
-	"github.com/20001172024/stormproof/sim/toy"
+	"github.com/20001172024/stormproof2/sim"
+	"github.com/20001172024/stormproof2/sim/raftsim"
+	"github.com/20001172024/stormproof2/sim/toy"
 )
 
 func main() {

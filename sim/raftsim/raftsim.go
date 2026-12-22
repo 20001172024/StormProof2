@@ -13,10 +13,10 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/20001172024/stormproof/kv"
-	"github.com/20001172024/stormproof/raft"
-	"github.com/20001172024/stormproof/server/host"
-	"github.com/20001172024/stormproof/sim"
+	"github.com/20001172024/stormproof2/kv"
+	"github.com/20001172024/stormproof2/raft"
+	"github.com/20001172024/stormproof2/server/host"
+	"github.com/20001172024/stormproof2/sim"
 )
 
 // Options configures the simulated Raft nodes.

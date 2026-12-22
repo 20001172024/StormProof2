@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/20001172024/stormproof/storage"
+	"github.com/20001172024/stormproof2/storage"
 )
 
 // Process is one simulated server. The simulator calls it when its timer

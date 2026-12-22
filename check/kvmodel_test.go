@@ -3,7 +3,7 @@ package check
 import (
 	"testing"
 
-	"github.com/20001172024/stormproof/kv"
+	"github.com/20001172024/stormproof2/kv"
 )
 
 func get(client int, key string, call, ret int64, found bool, value string) Op {

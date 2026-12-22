@@ -5,9 +5,9 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/20001172024/stormproof/raft"
-	"github.com/20001172024/stormproof/server/host"
-	"github.com/20001172024/stormproof/sim"
+	"github.com/20001172024/stormproof2/raft"
+	"github.com/20001172024/stormproof2/server/host"
+	"github.com/20001172024/stormproof2/sim"
 )
 
 // testOptions stops proposals at 12 s, leaving the last 3 s of a 15 s run

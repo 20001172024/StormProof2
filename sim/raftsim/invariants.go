@@ -6,10 +6,10 @@ import (
 	"fmt"
 	"slices"
 
-	"github.com/20001172024/stormproof/check"
-	"github.com/20001172024/stormproof/raft"
-	"github.com/20001172024/stormproof/server/host"
-	"github.com/20001172024/stormproof/sim"
+	"github.com/20001172024/stormproof2/check"
+	"github.com/20001172024/stormproof2/raft"
+	"github.com/20001172024/stormproof2/server/host"
+	"github.com/20001172024/stormproof2/sim"
 )
 
 // Invariants returns fresh copies of the election invariants. They keep

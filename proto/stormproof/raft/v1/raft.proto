@@ -5,7 +5,7 @@ syntax = "proto3";
 // state machine itself never sees protobuf types.
 package stormproof.raft.v1;
 
-option go_package = "github.com/20001172024/stormproof/proto/stormproof/raft/v1;raftv1";
+option go_package = "github.com/20001172024/stormproof2/proto/stormproof/raft/v1;raftv1";
 
 // RaftService carries Raft messages between servers. A Send delivers a
 // batch of messages for the receiving server; there is no reply beyond the

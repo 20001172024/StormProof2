@@ -14,7 +14,7 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/20001172024/stormproof/bench"
+	"github.com/20001172024/stormproof2/bench"
 )
 
 func main() {

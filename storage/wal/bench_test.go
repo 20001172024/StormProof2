@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/20001172024/stormproof/raft"
-	"github.com/20001172024/stormproof/storage"
+	"github.com/20001172024/stormproof2/raft"
+	"github.com/20001172024/stormproof2/storage"
 )
 
 // BenchmarkSave measures appending entries to a WAL on the real file

@@ -9,5 +9,5 @@ resources:
   - ../../../monitoring
 images:
   - name: stormproof
-    newName: ghcr.io/20001172024/stormproof
+    newName: ghcr.io/20001172024/stormproof2
     newTag: latest

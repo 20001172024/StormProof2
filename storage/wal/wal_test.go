@@ -7,8 +7,8 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/20001172024/stormproof/raft"
-	"github.com/20001172024/stormproof/sim"
+	"github.com/20001172024/stormproof2/raft"
+	"github.com/20001172024/stormproof2/sim"
 )
 
 func newDisk(seed uint64) *sim.Disk {

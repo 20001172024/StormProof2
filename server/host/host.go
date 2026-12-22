@@ -27,11 +27,11 @@ import (
 	"maps"
 	"slices"
 
-	"github.com/20001172024/stormproof/kv"
-	"github.com/20001172024/stormproof/raft"
-	"github.com/20001172024/stormproof/storage"
-	"github.com/20001172024/stormproof/storage/snap"
-	"github.com/20001172024/stormproof/storage/wal"
+	"github.com/20001172024/stormproof2/kv"
+	"github.com/20001172024/stormproof2/raft"
+	"github.com/20001172024/stormproof2/storage"
+	"github.com/20001172024/stormproof2/storage/snap"
+	"github.com/20001172024/stormproof2/storage/wal"
 )
 
 // Config configures a Host.

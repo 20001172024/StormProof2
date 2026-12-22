@@ -3,10 +3,10 @@ package raftsim
 import (
 	"fmt"
 
-	"github.com/20001172024/stormproof/check"
-	"github.com/20001172024/stormproof/kv"
-	"github.com/20001172024/stormproof/raft"
-	"github.com/20001172024/stormproof/sim"
+	"github.com/20001172024/stormproof2/check"
+	"github.com/20001172024/stormproof2/kv"
+	"github.com/20001172024/stormproof2/raft"
+	"github.com/20001172024/stormproof2/sim"
 )
 
 // Messages between clients and servers.

@@ -4,7 +4,7 @@ syntax = "proto3";
 // separately (M2/M3).
 package stormproof.kv.v1;
 
-option go_package = "github.com/20001172024/stormproof/proto/stormproof/kv/v1;kvv1";
+option go_package = "github.com/20001172024/stormproof2/proto/stormproof/kv/v1;kvv1";
 
 // KVService is a linearizable key-value store. Errors are reported as gRPC status
 // codes (for example, a request sent to a follower is rejected so the client

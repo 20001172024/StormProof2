@@ -1,7 +1,7 @@
 # StormProof
 
-[![ci](https://github.com/20001172024/StormProof/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/20001172024/StormProof/actions/workflows/ci.yml)
-[![nightly](https://github.com/20001172024/StormProof/actions/workflows/nightly.yml/badge.svg?branch=main)](https://github.com/20001172024/StormProof/actions/workflows/nightly.yml)
+[![ci](https://github.com/20001172024/StormProof2/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/20001172024/StormProof2/actions/workflows/ci.yml)
+[![nightly](https://github.com/20001172024/StormProof2/actions/workflows/nightly.yml/badge.svg?branch=main)](https://github.com/20001172024/StormProof2/actions/workflows/nightly.yml)
 
 A replicated key-value store on **Raft implemented from scratch**, tested by
 a **deterministic simulator** that runs the whole cluster in one process
@@ -111,7 +111,7 @@ cd visualizer && npm ci && npm run dev    # then drop a .jsonl trace on the page
 ```
 
 The visualizer is also published at
-**[20001172024.github.io/StormProof](https://20001172024.github.io/StormProof/)**,
+**[20001172024.github.io/StormProof2](https://20001172024.github.io/StormProof2/)**,
 preloaded with example traces: a leader crash, a leader cut off by a partition, an isolated
 follower with and without pre-vote, membership changes, and a planted bug
 caught by an invariant.

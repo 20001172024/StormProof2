@@ -4,9 +4,9 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/20001172024/stormproof/raft"
-	"github.com/20001172024/stormproof/sim"
-	"github.com/20001172024/stormproof/storage"
+	"github.com/20001172024/stormproof2/raft"
+	"github.com/20001172024/stormproof2/sim"
+	"github.com/20001172024/stormproof2/storage"
 )
 
 func entries(from, to uint64, term raft.Term) []raft.Entry {

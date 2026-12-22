@@ -26,8 +26,8 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/20001172024/stormproof/raft"
-	"github.com/20001172024/stormproof/storage"
+	"github.com/20001172024/stormproof2/raft"
+	"github.com/20001172024/stormproof2/storage"
 )
 
 // SyncPolicy says whether Save waits for the disk.

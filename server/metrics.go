@@ -9,7 +9,7 @@ import (
 	"github.com/prometheus/client_golang/prometheus/collectors"
 	"github.com/prometheus/client_golang/prometheus/promhttp"
 
-	"github.com/20001172024/stormproof/raft"
+	"github.com/20001172024/stormproof2/raft"
 )
 
 // metrics are the server's Prometheus metrics. Each server has its own

@@ -4,7 +4,7 @@ import (
 	"encoding/binary"
 	"testing"
 
-	"github.com/20001172024/stormproof/sim"
+	"github.com/20001172024/stormproof2/sim"
 )
 
 func testEnv(seed uint64, disk *sim.Disk) sim.Env {

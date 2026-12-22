@@ -4,8 +4,8 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/20001172024/stormproof/raft"
-	"github.com/20001172024/stormproof/sim"
+	"github.com/20001172024/stormproof2/raft"
+	"github.com/20001172024/stormproof2/sim"
 )
 
 // memberConfig is kvConfig with five server slots, three of them in the

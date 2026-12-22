@@ -20,7 +20,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/20001172024/stormproof/client"
+	"github.com/20001172024/stormproof2/client"
 )
 
 func main() {

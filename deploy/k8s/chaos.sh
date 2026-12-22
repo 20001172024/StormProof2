@@ -16,7 +16,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 
-IMAGE=${IMAGE:-ghcr.io/20001172024/stormproof:latest}
+IMAGE=${IMAGE:-ghcr.io/20001172024/stormproof2:latest}
 PARTITION=${PARTITION:-20}
 K=${KUBECTL:-kubectl}
 

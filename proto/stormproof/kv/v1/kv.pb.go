@@ -551,7 +551,7 @@ const file_stormproof_kv_v1_kv_proto_rawDesc = "" +
 	"\x03Get\x12\x1c.stormproof.kv.v1.GetRequest\x1a\x1d.stormproof.kv.v1.GetResponse\x12B\n" +
 	"\x03Put\x12\x1c.stormproof.kv.v1.PutRequest\x1a\x1d.stormproof.kv.v1.PutResponse\x12K\n" +
 	"\x06Delete\x12\x1f.stormproof.kv.v1.DeleteRequest\x1a .stormproof.kv.v1.DeleteResponse\x12c\n" +
-	"\x0eCompareAndSwap\x12'.stormproof.kv.v1.CompareAndSwapRequest\x1a(.stormproof.kv.v1.CompareAndSwapResponseB?Z=github.com/20001172024/stormproof/proto/stormproof/kv/v1;kvv1b\x06proto3"
+	"\x0eCompareAndSwap\x12'.stormproof.kv.v1.CompareAndSwapRequest\x1a(.stormproof.kv.v1.CompareAndSwapResponseB@Z>github.com/20001172024/stormproof2/proto/stormproof/kv/v1;kvv1b\x06proto3"
 
 var (
 	file_stormproof_kv_v1_kv_proto_rawDescOnce sync.Once

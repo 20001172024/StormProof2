@@ -27,8 +27,8 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/20001172024/stormproof/raft"
-	"github.com/20001172024/stormproof/server"
+	"github.com/20001172024/stormproof2/raft"
+	"github.com/20001172024/stormproof2/server"
 )
 
 func main() {

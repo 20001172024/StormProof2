@@ -10,9 +10,9 @@ import (
 	"google.golang.org/grpc/metadata"
 	"google.golang.org/grpc/status"
 
-	"github.com/20001172024/stormproof/kv"
-	kvv1 "github.com/20001172024/stormproof/proto/stormproof/kv/v1"
-	"github.com/20001172024/stormproof/server/host"
+	"github.com/20001172024/stormproof2/kv"
+	kvv1 "github.com/20001172024/stormproof2/proto/stormproof/kv/v1"
+	"github.com/20001172024/stormproof2/server/host"
 )
 
 // Trailer keys a server sets when it is not the leader, so the client can

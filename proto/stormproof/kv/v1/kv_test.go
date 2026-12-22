@@ -9,7 +9,7 @@ import (
 	"google.golang.org/grpc/credentials/insecure"
 	"google.golang.org/grpc/test/bufconn"
 
-	kvv1 "github.com/20001172024/stormproof/proto/stormproof/kv/v1"
+	kvv1 "github.com/20001172024/stormproof2/proto/stormproof/kv/v1"
 )
 
 // stubServer answers every call with fixed values. It exists only to prove

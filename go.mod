@@ -1,4 +1,4 @@
-module github.com/20001172024/stormproof
+module github.com/20001172024/stormproof2
 
 go 1.24.0
 

@@ -37,7 +37,7 @@ in the AWS console under Billing > Budgets.
   or `AWS_PROFILE`). Use an IAM user or role, not the root user.
 - Terraform 1.6 or later, kubectl, and an SSH key pair.
 - The StormProof image public on the GitHub Container Registry: CI pushes
-  `ghcr.io/20001172024/stormproof` on every merge to main. Make it public
+  `ghcr.io/20001172024/stormproof2` on every merge to main. Make it public
   once under GitHub > Packages > stormproof > Package settings > Change
   visibility.
 
@@ -98,7 +98,7 @@ Edit the arguments in `deploy/k8s/jobs/bench.yaml` for each workload (for
 example `-clients=32 -reads=0.1 -duration=20s`) and run it:
 
 ```bash
-sed 's|image: stormproof$|image: ghcr.io/20001172024/stormproof:latest|' deploy/k8s/jobs/bench.yaml | kubectl apply -f -
+sed 's|image: stormproof$|image: ghcr.io/20001172024/stormproof2:latest|' deploy/k8s/jobs/bench.yaml | kubectl apply -f -
 kubectl wait --for=condition=Complete job/stormproof-bench --timeout=5m && kubectl logs job/stormproof-bench
 kubectl delete job stormproof-bench
 ```
