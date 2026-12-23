@@ -3,7 +3,7 @@
 - **Where:** invariant checker (`sim/raftsim`)
 - **Found:** M3, first run of the new invariants
 - **Seed:** `partitions` profile, seed 1, 3 nodes
-- **Fixed in:** 4349306 (before the checker was first committed)
+- **Fixed in:** 27b4e99 (before the checker was first committed)
 
 ## Symptom
 

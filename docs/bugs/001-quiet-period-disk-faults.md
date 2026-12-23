@@ -3,7 +3,7 @@
 - **Where:** simulator (`sim`)
 - **Found:** M3, while adding the end-of-run convergence check
 - **Seed:** `crashes` profile, seed 4, 3 nodes, 15 s run with a 5 s quiet period
-- **Fixed in:** 955f4b8
+- **Fixed in:** 13bf1a9
 
 ## Symptom
 

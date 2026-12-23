@@ -3,7 +3,7 @@
 - **Where:** test workload (`sim/raftsim`)
 - **Found:** M3, while adding the end-of-run convergence check
 - **Seed:** `crashes` profile, seed 14, 3 nodes
-- **Fixed in:** 4349306 (before the workload was first committed)
+- **Fixed in:** 27b4e99 (before the workload was first committed)
 
 ## Symptom
 

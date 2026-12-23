@@ -4,7 +4,7 @@
 - **Found:** M9, the first sweep with the new `storm` profile
 - **Seeds:** `storm` profile, 3 nodes: 4 of seeds 1-400 (133, 259, 334,
   390), and 33 of seeds 1-2000, while `storm` had 100 ms maximum delays
-- **Fixed in:** 605e897 (pre-vote)
+- **Fixed in:** fbfdb1f (pre-vote)
 
 ## Symptom
 

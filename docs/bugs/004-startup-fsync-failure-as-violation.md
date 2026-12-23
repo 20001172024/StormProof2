@@ -3,7 +3,7 @@
 - **Where:** simulator (`sim`)
 - **Found:** M5, 1,000-seed sweep with 5 nodes and simulated clients
 - **Seeds:** `stormproof-sim -nodes 5 -profile all -seed 572` (also 224 and 987)
-- **Fixed in:** 498ae44
+- **Fixed in:** ff8c958
 
 ## Symptom
 

@@ -47,7 +47,7 @@ NODES=5 REPS=7 bench/recovery.sh
 For the before-and-after table, the same matrix ran against images built
 from each earlier commit (`git worktree add`, then `docker build` there).
 
-## Throughput and latency (final code, f335ecb)
+## Throughput and latency (final code, 69c21cc)
 
 **3 servers**
 
@@ -97,7 +97,7 @@ Benchmarking first showed write throughput *falling* as clients were
 added. Three changes fixed that; each was measured on its own, on the same
 machine, with the same matrix (3 servers, ops/sec, median of 3 runs):
 
-| Workload | Clients | before (b48de01) | + flow control (0cb8322) | + server batching (a872cd6) | + config fix (f335ecb) |
+| Workload | Clients | before (b59babd) | + flow control (2ef3817) | + server batching (989519d) | + config fix (69c21cc) |
 |---|---|---|---|---|---|
 | 10% reads | 1 | 582 | 578 | 630 | 594 |
 | 10% reads | 8 | 330 | 2,053 | 2,538 | 2,488 |
@@ -109,7 +109,7 @@ machine, with the same matrix (3 servers, ops/sec, median of 3 runs):
 | 90% reads | 8 | 3,970 | 3,862 | 3,816 | 4,606 |
 | 90% reads | 32 | 3,585 | 6,771 | 7,720 | 7,955 |
 
-1. **Flow control in Raft (0cb8322).** Every proposal, and every
+1. **Flow control in Raft (2ef3817).** Every proposal, and every
    acknowledgement that found more to send, resent all unacknowledged
    entries. Under steady load these chains of send, acknowledge, send
    piled up faster than they finished: before the fix, 8 write-heavy
@@ -119,12 +119,12 @@ machine, with the same matrix (3 servers, ops/sec, median of 3 runs):
    clients went from 330 to 2,053 ops/s (6.2 times), with median Put
    latency from 23.6 ms to 3.8 ms. (Found by profiling, then confirmed by
    an experiment that removed the resend; see design.md section 18.)
-2. **Batching in the server (a872cd6).** The event loop did one Raft
+2. **Batching in the server (989519d).** The event loop did one Raft
    Ready, so one fsync, per event. It now handles everything already
    queued (up to 512 events) with one Ready. That mostly helps at high
    concurrency, where many requests are queued: write-heavy at 32 clients
    went from 2,173 to 5,763 ops/s (2.7 times).
-3. **No full-log scan on every append (f335ecb).** Followers looked for the
+3. **No full-log scan on every append (69c21cc).** Followers looked for the
    latest configuration entry by scanning the whole log after every
    append. Its cost grows with the log (up to the 10,000 entries between
    snapshots). In this matrix the last column differs from the one before
@@ -135,7 +135,7 @@ machine, with the same matrix (3 servers, ops/sec, median of 3 runs):
 Single-client numbers barely move, as expected: one client never has more
 than one request to batch. Differences of up to about 10% between runs of
 the same code are noise on this shared VM; the read-heavy, 1-client cell of
-the a872cd6 column (946 ops/s, with one run's Put p99 at 45 ms) is likely
+the 989519d column (946 ops/s, with one run's Put p99 at 45 ms) is likely
 such a hiccup.
 
 Two more problems turned up on the way, neither in Raft itself:
@@ -144,7 +144,7 @@ Two more problems turned up on the way, neither in Raft itself:
   applied entry and every snapshot, and hashed the whole store after every
   write, for the simulator's state machine safety check. Memory grew
   forever and each write cost time proportional to the store's size (20%
-  of CPU in a profile). Now only the simulator keeps it (10d9fa9).
+  of CPU in a profile). Now only the simulator keeps it (70f1b69).
 - **The garbage collector held back the simulator** when it ran seeds in
   parallel (M9): see design.md section 17.
 
@@ -154,7 +154,7 @@ Two more problems turned up on the way, neither in Raft itself:
 kill the leader's container and measure from the moment the kill
 returns: how long until another server reports being leader, and how long
 until a write started after the kill succeeds. Repeated 7 times, restarting
-the killed server each time. Measured with the image from a872cd6 (the
+the killed server each time. Measured with the image from 989519d (the
 configuration fix after it doesn't touch elections).
 
 | Servers | election, median (range) | writes succeed again, median (range) |
